@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_cm_menu_home" android:id="@id/home" android:title="@string/main_home_title" />
+    <item android:icon="@drawable/ic_cm_menu_search" android:id="@id/guide" android:title="@string/main_usage_title" />
+    <item android:icon="@drawable/ic_cm_menu_credit" android:id="@id/esim" android:title="@string/main_history_title" />
+    <item android:icon="@drawable/ic_cm_menu_event" android:id="@id/call" android:title="@string/main_dial_title" />
+    <item android:icon="@drawable/ic_cm_menu_setting" android:id="@id/more" android:title="@string/main_more_title" />
+</menu>

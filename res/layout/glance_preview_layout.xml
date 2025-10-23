@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="#ff4972ef" android:layout_width="180.0dip" android:layout_height="180.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:textColor="@android:color/white" android:layout_gravity="center" android:id="@id/widget_preview_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="eSIM 위젯" />
+</FrameLayout>

@@ -1,0 +1,38 @@
+[
+  {
+    "continentId": "Asia",
+    "name": "아시아",
+    "isUse": true,
+    "sort": 1
+  },
+  {
+    "continentId": "Europe",
+    "name": "유럽",
+    "isUse": true,
+    "sort": 3
+  },
+  {
+    "continentId": "Americas",
+    "name": "아메리카",
+    "isUse": true,
+    "sort": 4
+  },
+  {
+    "continentId": "Oceania",
+    "name": "오세아니아",
+    "isUse": true,
+    "sort": 5
+  },
+  {
+    "continentId": "MiddleEast",
+    "name": "중동",
+    "isUse": true,
+    "sort": 6
+  },
+  {
+    "continentId": "Africa",
+    "name": "아프리카",
+    "isUse": true,
+    "sort": 7
+  }
+]

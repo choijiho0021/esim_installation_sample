@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/dosirakesim/mobileapp/esim/ui/setting/withdrawal/WithdrawalActivity$$ExternalSyntheticLambda1;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/dosirakesim/mobileapp/esim/ui/setting/withdrawal/WithdrawalActivity;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/dosirakesim/mobileapp/esim/ui/setting/withdrawal/WithdrawalActivity;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/dosirakesim/mobileapp/esim/ui/setting/withdrawal/WithdrawalActivity$$ExternalSyntheticLambda1;->f$0:Lcom/dosirakesim/mobileapp/esim/ui/setting/withdrawal/WithdrawalActivity;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 0
+
+    .line 0
+    iget-object p0, p0, Lcom/dosirakesim/mobileapp/esim/ui/setting/withdrawal/WithdrawalActivity$$ExternalSyntheticLambda1;->f$0:Lcom/dosirakesim/mobileapp/esim/ui/setting/withdrawal/WithdrawalActivity;
+
+    invoke-static {p0, p1}, Lcom/dosirakesim/mobileapp/esim/ui/setting/withdrawal/WithdrawalActivity;->$r8$lambda$59boREOztbrxD04RnBxUix_uLSs(Lcom/dosirakesim/mobileapp/esim/ui/setting/withdrawal/WithdrawalActivity;Landroid/view/View;)V
+
+    return-void
+.end method

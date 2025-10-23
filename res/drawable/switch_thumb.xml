@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:top="5.0dip" android:bottom="5.0dip" android:start="5.0dip" android:end="5.0dip">
+        <shape android:shape="oval">
+            <padding android:left="0.20000005dip" android:top="0.20000005dip" android:right="0.20000005dip" android:bottom="0.20000005dip" />
+            <solid android:color="#00cccccc" />
+        </shape>
+    </item>
+    <item android:top="5.0dip" android:bottom="5.0dip" android:start="5.0dip" android:end="5.0dip">
+        <shape android:shape="oval">
+            <padding android:left="0.100000024dip" android:top="0.100000024dip" android:right="0.100000024dip" android:bottom="0.100000024dip" />
+            <solid android:color="#06cccccc" />
+        </shape>
+    </item>
+    <item android:top="5.0dip" android:bottom="5.0dip" android:start="5.0dip" android:end="5.0dip">
+        <shape android:shape="oval">
+            <padding android:left="0.100000024dip" android:top="0.100000024dip" android:right="0.100000024dip" android:bottom="0.100000024dip" />
+            <solid android:color="#09cccccc" />
+        </shape>
+    </item>
+    <item android:top="5.0dip" android:bottom="5.0dip" android:start="5.0dip" android:end="5.0dip">
+        <shape android:shape="oval">
+            <padding android:left="0.100000024dip" android:top="0.100000024dip" android:right="0.100000024dip" android:bottom="0.100000024dip" />
+            <solid android:color="#0bcccccc" />
+        </shape>
+    </item>
+    <item android:top="5.0dip" android:bottom="5.0dip" android:start="5.0dip" android:end="5.0dip">
+        <shape android:shape="oval">
+            <padding android:left="0.100000024dip" android:top="0.100000024dip" android:right="0.100000024dip" android:bottom="0.100000024dip" />
+            <solid android:color="#0dcccccc" />
+        </shape>
+    </item>
+    <item android:top="5.0dip" android:bottom="5.0dip" android:start="5.0dip" android:end="5.0dip">
+        <shape android:shape="oval">
+            <padding android:left="0.100000024dip" android:top="0.100000024dip" android:right="0.100000024dip" android:bottom="0.100000024dip" />
+            <solid android:color="#10cccccc" />
+        </shape>
+    </item>
+    <item android:top="5.0dip" android:bottom="5.0dip" android:start="5.0dip" android:end="5.0dip">
+        <shape android:shape="oval">
+            <padding android:left="0.100000024dip" android:top="0.100000024dip" android:right="0.100000024dip" android:bottom="0.100000024dip" />
+            <solid android:color="#12cccccc" />
+        </shape>
+    </item>
+    <item android:top="5.0dip" android:bottom="5.0dip" android:start="5.0dip" android:end="5.0dip">
+        <shape android:shape="oval">
+            <padding android:left="0.100000024dip" android:top="0.100000024dip" android:right="0.100000024dip" android:bottom="0.100000024dip" />
+            <solid android:color="#15cccccc" />
+        </shape>
+    </item>
+    <item android:top="5.0dip" android:bottom="5.0dip" android:start="5.0dip" android:end="5.0dip">
+        <shape android:shape="oval">
+            <padding android:left="0.100000024dip" android:top="0.100000024dip" android:right="0.100000024dip" android:bottom="0.100000024dip" />
+            <solid android:color="#17cccccc" />
+        </shape>
+    </item>
+    <item android:top="5.0dip" android:bottom="5.0dip" android:start="5.0dip" android:end="5.0dip">
+        <shape android:shape="oval">
+            <padding android:left="0.100000024dip" android:top="0.100000024dip" android:right="0.100000024dip" android:bottom="0.100000024dip" />
+            <solid android:color="#1acccccc" />
+        </shape>
+    </item>
+    <item android:top="5.0dip" android:bottom="5.0dip" android:start="5.0dip" android:end="5.0dip">
+        <shape android:shape="oval">
+            <size android:height="20.0dip" android:width="20.0dip" />
+            <solid android:color="@color/c009" />
+        </shape>
+    </item>
+</layer-list>

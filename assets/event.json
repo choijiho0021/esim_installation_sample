@@ -1,0 +1,37 @@
+{
+  "resultCode": true,
+  "resultValue": [
+    {
+      "eventID": 49,
+      "imgURLEvent": "https://blob.wifidosirak.com/wm-esim/image/Event/FreeESIM_benefit_Ban.png",
+      "imgURLMainPc": "https://blob.wifidosirak.com/wm-esim/image/Event/PC_FreeESIM_event.jpg",
+      "imgURLMainMobile": "https://blob.wifidosirak.com/wm-esim/image/Event/MO_FreeESIM_event.jpg",
+      "redirectURL": "",
+      "redirectURLMobile": "https://dosirakesim.com/event/dosiraktalk?agent=app",
+      "category": "5401002",
+      "categoryName": "구매혜택",
+      "winnerAnnounce": "N",
+      "viewType": 0,
+      "orderSeq": 4,
+      "remark": "앱 통화 포인트",
+      "startDate": "2024-07-23T17:00:00",
+      "finishDate": "2025-09-28T00:00:00"
+    },
+    {
+      "eventID": 17,
+      "imgURLEvent": "https://wmstgbb001.blob.core.windows.net/wm-esim/image/benefit/benefitBan_DosirakMembers.png",
+      "imgURLMainPc": null,
+      "imgURLMainMobile": "https://wmstgbb001.blob.core.windows.net/wm-esim/image/benefit/benefitBan_DosirakMembers.png",
+      "redirectURL": "https://dosirakesim.com/event/dosirakMembers",
+      "redirectURLMobile": "https://dosirakesim.com/event/dosirakMembers?agent=app",
+      "category": "5401002",
+      "categoryName": "구매혜택",
+      "winnerAnnounce": null,
+      "viewType": 0,
+      "orderSeq": 5,
+      "remark": "도시락멤버스",
+      "startDate": "2023-04-01T00:00:00",
+      "finishDate": "2099-12-31T00:00:00"
+    }
+  ]
+}

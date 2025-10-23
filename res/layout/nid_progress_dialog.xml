@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@drawable/nid_progress_dialog_shape" android:layout_width="230.0dip" android:layout_height="108.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="15.0dip" android:textStyle="bold" android:textColor="@color/nid_progress_dialog_text" android:layout_gravity="center_horizontal" android:id="@id/nid_progress_dialog_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28.0dip" android:text="Test" android:letterSpacing="-0.03" />
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/nid_progress_dialog_animation" android:layout_width="34.0dip" android:layout_height="14.0dip" android:layout_marginTop="17.0dip" app:lottie_fileName="progress.json" app:lottie_loop="true" />
+</FrameLayout>

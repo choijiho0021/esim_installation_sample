@@ -1,0 +1,140 @@
+.class public final Lcom/kakao/sdk/user/UserApiClient$Companion;
+.super Ljava/lang/Object;
+.source "UserApiClient.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/kakao/sdk/user/UserApiClient;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Companion"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0006\u0008\u0086\u0003\u0018\u00002\u00020\u0001B\u0007\u0008\u0002\u00a2\u0006\u0002\u0010\u0002R!\u0010\u0003\u001a\u00020\u00048FX\u0087\u0084\u0002\u00a2\u0006\u0012\n\u0004\u0008\u0008\u0010\t\u0012\u0004\u0008\u0005\u0010\u0002\u001a\u0004\u0008\u0006\u0010\u0007\u00a8\u0006\n"
+    }
+    d2 = {
+        "Lcom/kakao/sdk/user/UserApiClient$Companion;",
+        "",
+        "()V",
+        "instance",
+        "Lcom/kakao/sdk/user/UserApiClient;",
+        "getInstance$annotations",
+        "getInstance",
+        "()Lcom/kakao/sdk/user/UserApiClient;",
+        "instance$delegate",
+        "Lkotlin/Lazy;",
+        "user_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x5,
+        0x1
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field static final synthetic $$delegatedProperties:[Lkotlin/reflect/KProperty;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "[",
+            "Lkotlin/reflect/KProperty<",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 5
+
+    const/4 v0, 0x1
+
+    new-array v0, v0, [Lkotlin/reflect/KProperty;
+
+    .line 452
+    new-instance v1, Lkotlin/jvm/internal/PropertyReference1Impl;
+
+    const-class v2, Lcom/kakao/sdk/user/UserApiClient$Companion;
+
+    invoke-static {v2}, Lkotlin/jvm/internal/Reflection;->getOrCreateKotlinClass(Ljava/lang/Class;)Lkotlin/reflect/KClass;
+
+    move-result-object v2
+
+    check-cast v2, Lkotlin/reflect/KDeclarationContainer;
+
+    const-string v3, "instance"
+
+    const-string v4, "getInstance()Lcom/kakao/sdk/user/UserApiClient;"
+
+    invoke-direct {v1, v2, v3, v4}, Lkotlin/jvm/internal/PropertyReference1Impl;-><init>(Lkotlin/reflect/KDeclarationContainer;Ljava/lang/String;Ljava/lang/String;)V
+
+    check-cast v1, Lkotlin/jvm/internal/PropertyReference1;
+
+    invoke-static {v1}, Lkotlin/jvm/internal/Reflection;->property1(Lkotlin/jvm/internal/PropertyReference1;)Lkotlin/reflect/KProperty1;
+
+    move-result-object v1
+
+    check-cast v1, Lkotlin/reflect/KProperty;
+
+    const/4 v2, 0x0
+
+    aput-object v1, v0, v2
+
+    sput-object v0, Lcom/kakao/sdk/user/UserApiClient$Companion;->$$delegatedProperties:[Lkotlin/reflect/KProperty;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    .line 447
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/kakao/sdk/user/UserApiClient$Companion;-><init>()V
+
+    return-void
+.end method
+
+.method public static synthetic getInstance$annotations()V
+    .locals 0
+    .annotation runtime Lkotlin/jvm/JvmStatic;
+    .end annotation
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getInstance()Lcom/kakao/sdk/user/UserApiClient;
+    .locals 0
+
+    .line 452
+    invoke-static {}, Lcom/kakao/sdk/user/UserApiClient;->access$getInstance$delegate$cp()Lkotlin/Lazy;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/kakao/sdk/user/UserApiClient;
+
+    return-object p0
+.end method

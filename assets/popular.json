@@ -1,0 +1,40 @@
+{
+  "resultCode": true,
+  "resultValue": [
+    {
+      "countryId": "JPN",
+      "name": "일본",
+      "imageUrl": "https://dosirakesim.com/images/main/Country_Japan.png",
+      "isInbound": 0,
+      "isOutbound": 1
+    },
+    {
+      "countryId": "TWN",
+      "name": "대만",
+      "imageUrl": "https://dosirakesim.com/images/main/Country_Taiwan.png",
+      "isInbound": 0,
+      "isOutbound": 2
+    },
+    {
+      "countryId": "VNM",
+      "name": "베트남",
+      "imageUrl": "https://dosirakesim.com/images/main/Country_Vietnam.png",
+      "isInbound": 0,
+      "isOutbound": 3
+    },
+    {
+      "countryId": "SIG",
+      "name": "싱가포르",
+      "imageUrl": "https://dosirakesim.com/images/main/Country_Singapore.png",
+      "isInbound": 0,
+      "isOutbound": 4
+    },
+    {
+      "countryId": "USA",
+      "name": "미국",
+      "imageUrl": "https://dosirakesim.com/images/main/Country_USA-Canada.png",
+      "isInbound": 0,
+      "isOutbound": 5
+    }
+  ]
+}

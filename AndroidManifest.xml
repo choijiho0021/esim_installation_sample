@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:requiredSplitTypes="base__abi,base__density" android:splitTypes="" package="com.dosirakesim.mobileapp" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera" android:required="true"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:maxSdkVersion="29" android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <queries>
+        <package android:name="com.boneit.android.dosirac"/>
+        <package android:name="com.nhn.android.search"/>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <package android:name="com.android.chrome"/>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.kakao.talk"/>
+        <package android:name="com.kakao.talk.alpha"/>
+        <package android:name="com.kakao.talk.sandbox"/>
+        <package android:name="com.kakao.onetalk"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="com.appsflyer.referrer.INSTALL_PROVIDER"/>
+        </intent>
+        <package android:name="com.instagram.android"/>
+        <package android:name="com.xiaomi.mipicks"/>
+    </queries>
+    <queries>
+        <package android:name="com.android.chrome"/>
+    </queries>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <permission android:name="com.dosirakesim.mobileapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.dosirakesim.mobileapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-feature android:name="android.hardware.camera.front" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false"/>
+    <uses-feature android:name="android.hardware.screen.landscape" android:required="false"/>
+    <uses-feature android:name="android.hardware.wifi" android:required="false"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="false" android:fullBackupContent="@xml/appsflyer_backup_rules" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher_dosirak_square" android:label="@string/app_name" android:name="com.dosirakesim.mobileapp.esim.AppApplication" android:requestLegacyExternalStorage="true" android:roundIcon="@mipmap/ic_launcher_dosirak_circle" android:supportsRtl="true" android:theme="@style/Theme.Dosirak_esim" android:usesCleartextTraffic="true">
+        <activity android:exported="true" android:name="com.dosirakesim.mobileapp.esim.ui.main.MainActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Dosirak_esim" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="true" android:name="com.dosirakesim.mobileapp.renew.main.ActivitySplash" android:screenOrientation="portrait" android:theme="@style/Theme.eSim.launcher">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="dosirakesim"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="widemobile"/>
+                <data android:host="dosirakesim.installer"/>
+                <data android:pathPrefix="/app"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.dosirakesim.mobileapp.renew.coupon.ActivityCouponUse" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.renew.main.ActivityPermission" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:name="com.dosirakesim.mobileapp.renew.purchase.ActivityPurchase" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:name="com.dosirakesim.mobileapp.renew.coupon.ActivityCouponList" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:name="com.dosirakesim.mobileapp.renew.more.ActivityEvent" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.renew.history.ActivityHistoryCancelComplete" android:noHistory="true" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:name="com.dosirakesim.mobileapp.renew.history.ActivityHistoryCancel" android:noHistory="true" android:screenOrientation="portrait" android:windowSoftInputMode="adjustUnspecified|stateUnspecified"/>
+        <activity android:name="com.dosirakesim.mobileapp.renew.history.ActivityHistoryGuest" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.renew.history.ActivityHistoryDetail" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:name="com.dosirakesim.mobileapp.renew.history.ActivityHistory" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.webview.ActivityWebView" android:screenOrientation="portrait" android:theme="@style/Theme.eSim.Web"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.search.SearchActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.product.ProductActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.product.filter.ProductFilterActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.product.detail.ProductDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.dosirakesim.mobileapp.esim.ui.login.LoginActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.main.dial.contact.ActivityDialContact" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.main.dial.history.DialHistoryActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.main.dial.point.DialPointActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.main.dial.country.DialCountryActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.join.terms.JoinTermsActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.join.info.JoinInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.join.complete.JoinCompleteActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="com.dosirakesim.mobileapp.esim.ui.main.more.memberinfo.MemberInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.cart.CartActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.main.history.guest.HistoryGuestActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.setting.SettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.main.more.history.MoreHistoryActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.setting.info.InfoEditActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.setting.withdrawal.WithdrawalActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.setting.alarm.SettingAlarmActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.main.more.point.PointActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.main.dial.outbound.DialOutboundActivity" android:screenOrientation="portrait" android:theme="@style/Theme.eSim.Outbound"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.main.more.event.EventActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.main.more.history.guest.MoreHistoryGuestActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.product.apn.ProductApnActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.login.pwd.FindPwdActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.login.id.FindIdActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.login.id.result.FindIdResultActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.webview.purchase.PurchaseWebViewActivity" android:screenOrientation="portrait" android:theme="@style/Theme.eSim.Web"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.webview.inquiry.ActivityInquiry" android:screenOrientation="portrait" android:theme="@style/Theme.eSim.Web"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.insurance.InsuranceCalActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.insurance.InsuranceRegisterActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.insurance.InsuranceScheduleActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.insurance.InsuranceCoverageActivity" android:screenOrientation="portrait"/>
+        <service android:foregroundServiceType="microphone" android:name="com.dosirakesim.mobileapp.esim.util.OutboundService"/>
+        <activity android:exported="true" android:name="com.dosirakesim.mobileapp.renew.more.ActivityNotice" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="com.dosirakesim.mobileapp.renew.more.ActivityCsCenter" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="com.dosirakesim.mobileapp.renew.more.ActivityFaq" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="com.dosirakesim.mobileapp.renew.more.ActivityInquiryV2" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.kakao.sdk.auth.AuthCodeHandlerActivity" android:theme="@style/TransparentCompat">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="oauth" android:scheme="kakao57beaa1515525e53f7c0d1f7c2b01752"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.dosirakesim.mobileapp.esim.util.KakaoSdkProvider" android:exported="false" android:name="com.dosirakesim.mobileapp.esim.util.KakaoSdkProvider"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:label="@string/app_name" android:name="com.facebook.FacebookActivity" android:theme="@style/com_facebook_activity_theme"/>
+        <activity android:exported="true" android:name="com.facebook.CustomTabActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="@string/fb_login_protocol_scheme"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="cct.com.dosirakesim.mobileapp" android:scheme="fbconnect"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.dosirakesim.mobileapp.renew.kcp.ActivityKCP" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.login.pwd.result.FindPwdResultActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.purchase.complete.PurchaseCompleteActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.insurance.InsuranceEmergencyServiceActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.insurance.InsuranceConfirmActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.insurance.InsuranceCoDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.main.more.history.detail.MoreHistoryDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.dosirakesim.mobileapp.esim.ui.main.history.detail.HistoryDetailActivity" android:screenOrientation="portrait"/>
+        <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@string/facebook_app_id"/>
+        <meta-data android:name="com.facebook.sdk.ClientToken" android:value="@string/facebook_client_token"/>
+        <meta-data android:name="com.kakao.ad.tracker.TRACK_ID" android:value="@string/kakao_ad_track_id"/>
+        <meta-data android:name="google_analytics_automatic_screen_reporting_enabled" android:value="true"/>
+        <meta-data android:name="com.facebook.sdk.AutoLogAppEventsEnabled" android:value="true"/>
+        <meta-data android:name="com.facebook.sdk.AdvertiserIDCollectionEnabled" android:value="true"/>
+        <meta-data android:name="com.appsflyer.FacebookApplicationId" android:value="@string/facebook_application_id"/>
+        <service android:exported="true" android:name="com.dosirakesim.mobileapp.common.utils.push.FCMService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.dosirakesim.mobileapp.provider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
+        </provider>
+        <activity android:name="com.widemobile.esiminstaller.aam" android:screenOrientation="portrait"/>
+        <activity android:name="com.widemobile.esiminstaller.aba" android:screenOrientation="portrait"/>
+        <activity android:name="com.widemobile.esiminstaller.abg" android:screenOrientation="portrait"/>
+        <service android:exported="true" android:name="com.widemobile.esiminstaller.CarrierEuiccProvisioningService" android:permission="android.permission.WRITE_EMBEDDED_SUBSCRIPTIONS">
+            <intent-filter>
+                <action android:name="android.service.euicc.action.BIND_CARRIER_PROVISIONING_SERVICE"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="orientation|screenSize" android:name="com.navercorp.nid.oauth.NidOAuthBridgeActivity" android:theme="@style/Theme.AppCompat.Transparent.NoActionBar"/>
+        <activity android:configChanges="orientation|screenSize" android:label="OAuth2.0 by WebView" android:name="com.navercorp.nid.oauth.activity.NidOAuthWebViewActivity" android:screenOrientation="behind" android:theme="@style/Theme.AppCompat.Transparent.NoActionBar"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="true" android:label="OAuth2.0 by Custom tabs" android:launchMode="singleTask" android:name="com.navercorp.nid.oauth.activity.NidOAuthCustomTabActivity" android:screenOrientation="behind" android:theme="@style/Theme.AppCompat.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="authorize" android:path="/" android:scheme="naver3rdpartylogin"/>
+            </intent-filter>
+        </activity>
+        <activity android:launchMode="singleTask" android:name="com.tosspayments.paymentsdk.activity.TossPaymentActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="com.tosspayments.paymentsdk.activity.TossPaymentsWebActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.kakao.sdk.auth.TalkAuthCodeActivity" android:theme="@style/TransparentCompat"/>
+        <activity android:name="com.facebook.CustomTabMainActivity"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.ktx.FirebaseDatabaseLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.ktx.FirebaseAnalyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.ktx.FirebaseCrashlyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <provider android:authorities="com.dosirakesim.mobileapp.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <uses-library android:name="com.android.extensions.xr" android:required="false"/>
+        <uses-native-library android:name="libopenxr.google.so" android:required="false"/>
+        <activity android:exported="true" android:name="androidx.compose.ui.tooling.PreviewActivity"/>
+        <provider android:authorities="com.dosirakesim.mobileapp.FacebookInitProvider" android:exported="false" android:name="com.facebook.internal.FacebookInitProvider"/>
+        <receiver android:exported="false" android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.dosirakesim.mobileapp.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.dosirakesim.mobileapp.kakao.ad.tracker.initialize" android:exported="false" android:name="com.kakao.ad.tracker.KakaoAdInitProvider"/>
+        <receiver android:exported="true" android:name="com.kakao.ad.tracker.KakaoAdInstallReferrerReceiver" android:permission="android.permission.INSTALL_PACKAGES">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <activity android:clearTaskOnLaunch="true" android:name="com.journeyapps.barcodescanner.CaptureActivity" android:screenOrientation="sensorLandscape" android:stateNotNeeded="true" android:theme="@style/zxing_CaptureTheme" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="2"/>
+    </application>
+</manifest>

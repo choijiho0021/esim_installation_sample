@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:motion="http://schemas.android.com/apk/res-auto">
+    <Transition motion:constraintSetEnd="@layout/activity_main_home_end" motion:constraintSetStart="@layout/activity_main_home" motion:motionInterpolator="linear">
+        <OnSwipe motion:dragDirection="dragUp" motion:touchAnchorId="@id/parent_item" motion:touchAnchorSide="top" />
+    </Transition>
+</MotionScene>

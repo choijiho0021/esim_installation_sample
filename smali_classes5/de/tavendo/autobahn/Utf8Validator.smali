@@ -1,0 +1,591 @@
+.class public Lde/tavendo/autobahn/Utf8Validator;
+.super Ljava/lang/Object;
+.source "Utf8Validator.java"
+
+
+# static fields
+.field private static final ACCEPT:I = 0x0
+
+.field private static final DFA:[I
+
+.field private static final REJECT:I = 0x1
+
+
+# instance fields
+.field private mPos:I
+
+.field private mState:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    const/16 v0, 0x190
+
+    .line 37
+    new-array v0, v0, [I
+
+    fill-array-data v0, :array_0
+
+    sput-object v0, Lde/tavendo/autobahn/Utf8Validator;->DFA:[I
+
+    return-void
+
+    :array_0
+    .array-data 4
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x9
+        0x9
+        0x9
+        0x9
+        0x9
+        0x9
+        0x9
+        0x9
+        0x9
+        0x9
+        0x9
+        0x9
+        0x9
+        0x9
+        0x9
+        0x9
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x7
+        0x8
+        0x8
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0x2
+        0xa
+        0x3
+        0x3
+        0x3
+        0x3
+        0x3
+        0x3
+        0x3
+        0x3
+        0x3
+        0x3
+        0x3
+        0x3
+        0x4
+        0x3
+        0x3
+        0xb
+        0x6
+        0x6
+        0x6
+        0x5
+        0x8
+        0x8
+        0x8
+        0x8
+        0x8
+        0x8
+        0x8
+        0x8
+        0x8
+        0x8
+        0x8
+        0x0
+        0x1
+        0x2
+        0x3
+        0x5
+        0x8
+        0x7
+        0x1
+        0x1
+        0x1
+        0x4
+        0x6
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x0
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x0
+        0x1
+        0x0
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x2
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x2
+        0x1
+        0x2
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x2
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x2
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x2
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x3
+        0x1
+        0x3
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x3
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x3
+        0x1
+        0x3
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x3
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+        0x1
+    .end array-data
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 64
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 65
+    invoke-virtual {p0}, Lde/tavendo/autobahn/Utf8Validator;->reset()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public isValid()Z
+    .locals 0
+
+    .line 96
+    iget p0, p0, Lde/tavendo/autobahn/Utf8Validator;->mState:I
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return p0
+.end method
+
+.method public position()I
+    .locals 0
+
+    .line 86
+    iget p0, p0, Lde/tavendo/autobahn/Utf8Validator;->mPos:I
+
+    return p0
+.end method
+
+.method public reset()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 73
+    iput v0, p0, Lde/tavendo/autobahn/Utf8Validator;->mState:I
+
+    .line 74
+    iput v0, p0, Lde/tavendo/autobahn/Utf8Validator;->mPos:I
+
+    return-void
+.end method
+
+.method public validate([B)Z
+    .locals 2
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "data"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    .line 126
+    array-length v1, p1
+
+    invoke-virtual {p0, p1, v0, v1}, Lde/tavendo/autobahn/Utf8Validator;->validate([BII)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public validate([BII)Z
+    .locals 5
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0,
+            0x0
+        }
+        names = {
+            "data",
+            "off",
+            "len"
+        }
+    .end annotation
+
+    move v0, p2
+
+    :goto_0
+    add-int v1, p2, p3
+
+    const/4 v2, 0x1
+
+    if-ge v0, v1, :cond_1
+
+    .line 109
+    sget-object v1, Lde/tavendo/autobahn/Utf8Validator;->DFA:[I
+
+    iget v3, p0, Lde/tavendo/autobahn/Utf8Validator;->mState:I
+
+    shl-int/lit8 v3, v3, 0x4
+
+    add-int/lit16 v3, v3, 0x100
+
+    aget-byte v4, p1, v0
+
+    and-int/lit16 v4, v4, 0xff
+
+    aget v4, v1, v4
+
+    add-int/2addr v3, v4
+
+    aget v1, v1, v3
+
+    iput v1, p0, Lde/tavendo/autobahn/Utf8Validator;->mState:I
+
+    if-ne v1, v2, :cond_0
+
+    .line 111
+    iget p1, p0, Lde/tavendo/autobahn/Utf8Validator;->mPos:I
+
+    add-int/2addr p1, v0
+
+    iput p1, p0, Lde/tavendo/autobahn/Utf8Validator;->mPos:I
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_0
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    .line 115
+    :cond_1
+    iget p1, p0, Lde/tavendo/autobahn/Utf8Validator;->mPos:I
+
+    add-int/2addr p1, p3
+
+    iput p1, p0, Lde/tavendo/autobahn/Utf8Validator;->mPos:I
+
+    return v2
+.end method

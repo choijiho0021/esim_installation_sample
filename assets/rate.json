@@ -1,0 +1,1513 @@
+{
+  "retCode": 1,
+  "rate": {
+    "data": [
+      {
+        "rateId": "ACT0009@CMT0001@ABW",
+        "nationalUniqueId": "ABW",
+        "landRate": 418.0,
+        "mobileRate": 785.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@AFG",
+        "nationalUniqueId": "AFG",
+        "landRate": 793.0,
+        "mobileRate": 793.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@AGO",
+        "nationalUniqueId": "AGO",
+        "landRate": 272.0,
+        "mobileRate": 569.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@AIA",
+        "nationalUniqueId": "AIA",
+        "landRate": 966.0,
+        "mobileRate": 966.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ALA",
+        "nationalUniqueId": "ALA",
+        "landRate": 194.0,
+        "mobileRate": 194.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ALB",
+        "nationalUniqueId": "ALB",
+        "landRate": 1596.0,
+        "mobileRate": 1596.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@AND",
+        "nationalUniqueId": "AND",
+        "landRate": 479.0,
+        "mobileRate": 479.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ARE",
+        "nationalUniqueId": "ARE",
+        "landRate": 612.0,
+        "mobileRate": 612.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ARG",
+        "nationalUniqueId": "ARG",
+        "landRate": 39.0,
+        "mobileRate": 931.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ARM",
+        "nationalUniqueId": "ARM",
+        "landRate": 897.0,
+        "mobileRate": 897.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ASM",
+        "nationalUniqueId": "ASM",
+        "landRate": 207.0,
+        "mobileRate": 207.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ATG",
+        "nationalUniqueId": "ATG",
+        "landRate": 793.0,
+        "mobileRate": 793.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@AUS",
+        "nationalUniqueId": "AUS",
+        "landRate": 91.0,
+        "mobileRate": 207.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@AUT",
+        "nationalUniqueId": "AUT",
+        "landRate": 500.0,
+        "mobileRate": 1044.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@AZE",
+        "nationalUniqueId": "AZE",
+        "landRate": 1587.0,
+        "mobileRate": 1587.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BDI",
+        "nationalUniqueId": "BDI",
+        "landRate": 2040.0,
+        "mobileRate": 2040.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BEL",
+        "nationalUniqueId": "BEL",
+        "landRate": 341.0,
+        "mobileRate": 906.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BEN",
+        "nationalUniqueId": "BEN",
+        "landRate": 793.0,
+        "mobileRate": 1470.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BES",
+        "nationalUniqueId": "BES",
+        "landRate": 241.0,
+        "mobileRate": 241.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BFA",
+        "nationalUniqueId": "BFA",
+        "landRate": 1358.0,
+        "mobileRate": 1358.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BGD",
+        "nationalUniqueId": "BGD",
+        "landRate": 138.0,
+        "mobileRate": 138.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BGR",
+        "nationalUniqueId": "BGR",
+        "landRate": 1587.0,
+        "mobileRate": 1587.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BHR",
+        "nationalUniqueId": "BHR",
+        "landRate": 660.0,
+        "mobileRate": 660.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BHS",
+        "nationalUniqueId": "BHS",
+        "landRate": 793.0,
+        "mobileRate": 793.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BLR",
+        "nationalUniqueId": "BLR",
+        "landRate": 1294.0,
+        "mobileRate": 1324.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BLZ",
+        "nationalUniqueId": "BLZ",
+        "landRate": 897.0,
+        "mobileRate": 923.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BMU",
+        "nationalUniqueId": "BMU",
+        "landRate": 185.0,
+        "mobileRate": 185.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BOL",
+        "nationalUniqueId": "BOL",
+        "landRate": 401.0,
+        "mobileRate": 655.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BRA",
+        "nationalUniqueId": "BRA",
+        "landRate": 410.0,
+        "mobileRate": 410.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BRB",
+        "nationalUniqueId": "BRB",
+        "landRate": 1246.0,
+        "mobileRate": 1246.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BRN",
+        "nationalUniqueId": "BRN",
+        "landRate": 138.0,
+        "mobileRate": 138.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@BTN",
+        "nationalUniqueId": "BTN",
+        "landRate": 211.0,
+        "mobileRate": 211.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CAF",
+        "nationalUniqueId": "CAF",
+        "landRate": 2354.0,
+        "mobileRate": 2354.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CAN",
+        "nationalUniqueId": "CAN",
+        "landRate": 91.0,
+        "mobileRate": 91.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CCK",
+        "nationalUniqueId": "CCK",
+        "landRate": 91.0,
+        "mobileRate": 207.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CHE",
+        "nationalUniqueId": "CHE",
+        "landRate": 116.0,
+        "mobileRate": 1971.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CHL",
+        "nationalUniqueId": "CHL",
+        "landRate": 30.0,
+        "mobileRate": 116.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CHN",
+        "nationalUniqueId": "CHN",
+        "landRate": 138.0,
+        "mobileRate": 138.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CMR",
+        "nationalUniqueId": "CMR",
+        "landRate": 3398.0,
+        "mobileRate": 3398.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@COD",
+        "nationalUniqueId": "COD",
+        "landRate": 2221.0,
+        "mobileRate": 2221.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@COG",
+        "nationalUniqueId": "COG",
+        "landRate": 2221.0,
+        "mobileRate": 2221.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@COL",
+        "nationalUniqueId": "COL",
+        "landRate": 207.0,
+        "mobileRate": 207.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CPV",
+        "nationalUniqueId": "CPV",
+        "landRate": 729.0,
+        "mobileRate": 729.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CRI",
+        "nationalUniqueId": "CRI",
+        "landRate": 328.0,
+        "mobileRate": 328.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CUB",
+        "nationalUniqueId": "CUB",
+        "landRate": 2717.0,
+        "mobileRate": 2717.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CUW",
+        "nationalUniqueId": "CUW",
+        "landRate": 241.0,
+        "mobileRate": 241.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CXR",
+        "nationalUniqueId": "CXR",
+        "landRate": 91.0,
+        "mobileRate": 207.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CYM",
+        "nationalUniqueId": "CYM",
+        "landRate": 729.0,
+        "mobileRate": 729.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CYP",
+        "nationalUniqueId": "CYP",
+        "landRate": 142.0,
+        "mobileRate": 160.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@CZE",
+        "nationalUniqueId": "CZE",
+        "landRate": 388.0,
+        "mobileRate": 336.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@DEU",
+        "nationalUniqueId": "DEU",
+        "landRate": 91.0,
+        "mobileRate": 453.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@DMA",
+        "nationalUniqueId": "DMA",
+        "landRate": 1065.0,
+        "mobileRate": 1065.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@DNK",
+        "nationalUniqueId": "DNK",
+        "landRate": 91.0,
+        "mobileRate": 91.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@DZA",
+        "nationalUniqueId": "DZA",
+        "landRate": 2354.0,
+        "mobileRate": 2354.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@EGY",
+        "nationalUniqueId": "EGY",
+        "landRate": 349.0,
+        "mobileRate": 397.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ERI",
+        "nationalUniqueId": "ERI",
+        "landRate": 772.0,
+        "mobileRate": 772.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ESP",
+        "nationalUniqueId": "ESP",
+        "landRate": 160.0,
+        "mobileRate": 160.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@EST",
+        "nationalUniqueId": "EST",
+        "landRate": 207.0,
+        "mobileRate": 1596.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ETH",
+        "nationalUniqueId": "ETH",
+        "landRate": 1065.0,
+        "mobileRate": 1065.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@FIN",
+        "nationalUniqueId": "FIN",
+        "landRate": 194.0,
+        "mobileRate": 194.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@FJI",
+        "nationalUniqueId": "FJI",
+        "landRate": 1315.0,
+        "mobileRate": 1315.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@FRA",
+        "nationalUniqueId": "FRA",
+        "landRate": 116.0,
+        "mobileRate": 319.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@FSM",
+        "nationalUniqueId": "FSM",
+        "landRate": 3885.0,
+        "mobileRate": 3885.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@GAB",
+        "nationalUniqueId": "GAB",
+        "landRate": 1850.0,
+        "mobileRate": 1928.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@GBR",
+        "nationalUniqueId": "GBR",
+        "landRate": 60.0,
+        "mobileRate": 906.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@GEO",
+        "nationalUniqueId": "GEO",
+        "landRate": 962.0,
+        "mobileRate": 962.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@GGY",
+        "nationalUniqueId": "GGY",
+        "landRate": 60.0,
+        "mobileRate": 906.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@GHA",
+        "nationalUniqueId": "GHA",
+        "landRate": 1022.0,
+        "mobileRate": 1022.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@GIN",
+        "nationalUniqueId": "GIN",
+        "landRate": 1656.0,
+        "mobileRate": 1656.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@GNB",
+        "nationalUniqueId": "GNB",
+        "landRate": 1656.0,
+        "mobileRate": 1656.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@GNQ",
+        "nationalUniqueId": "GNQ",
+        "landRate": 1790.0,
+        "mobileRate": 1790.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@GRC",
+        "nationalUniqueId": "GRC",
+        "landRate": 116.0,
+        "mobileRate": 345.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@GRD",
+        "nationalUniqueId": "GRD",
+        "landRate": 841.0,
+        "mobileRate": 841.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@GRL",
+        "nationalUniqueId": "GRL",
+        "landRate": 2674.0,
+        "mobileRate": 2674.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@GTM",
+        "nationalUniqueId": "GTM",
+        "landRate": 612.0,
+        "mobileRate": 612.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@GUM",
+        "nationalUniqueId": "GUM",
+        "landRate": 129.0,
+        "mobileRate": 129.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@GUY",
+        "nationalUniqueId": "GUY",
+        "landRate": 1022.0,
+        "mobileRate": 1022.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@HKG",
+        "nationalUniqueId": "HKG",
+        "landRate": 116.0,
+        "mobileRate": 129.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@HND",
+        "nationalUniqueId": "HND",
+        "landRate": 793.0,
+        "mobileRate": 793.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@HRV",
+        "nationalUniqueId": "HRV",
+        "landRate": 724.0,
+        "mobileRate": 1902.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@HTI",
+        "nationalUniqueId": "HTI",
+        "landRate": 1013.0,
+        "mobileRate": 1013.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@HUN",
+        "nationalUniqueId": "HUN",
+        "landRate": 47.0,
+        "mobileRate": 241.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@IDN",
+        "nationalUniqueId": "IDN",
+        "landRate": 250.0,
+        "mobileRate": 250.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@IMN",
+        "nationalUniqueId": "IMN",
+        "landRate": 60.0,
+        "mobileRate": 906.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@IND",
+        "nationalUniqueId": "IND",
+        "landRate": 78.0,
+        "mobileRate": 78.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@IRL",
+        "nationalUniqueId": "IRL",
+        "landRate": 91.0,
+        "mobileRate": 91.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@IRN",
+        "nationalUniqueId": "IRN",
+        "landRate": 617.0,
+        "mobileRate": 617.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@IRQ",
+        "nationalUniqueId": "IRQ",
+        "landRate": 841.0,
+        "mobileRate": 841.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ISL",
+        "nationalUniqueId": "ISL",
+        "landRate": 91.0,
+        "mobileRate": 164.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ISR",
+        "nationalUniqueId": "ISR",
+        "landRate": 116.0,
+        "mobileRate": 207.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ISRP",
+        "nationalUniqueId": "ISRP",
+        "landRate": 116.0,
+        "mobileRate": 116.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ITA",
+        "nationalUniqueId": "ITA",
+        "landRate": 43.0,
+        "mobileRate": 1600.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@JAM",
+        "nationalUniqueId": "JAM",
+        "landRate": 763.0,
+        "mobileRate": 897.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@JEY",
+        "nationalUniqueId": "JEY",
+        "landRate": 60.0,
+        "mobileRate": 906.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@JPN",
+        "nationalUniqueId": "JPN",
+        "landRate": 47.0,
+        "mobileRate": 177.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@KAZ",
+        "nationalUniqueId": "KAZ",
+        "landRate": 1475.0,
+        "mobileRate": 1475.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@KEN",
+        "nationalUniqueId": "KEN",
+        "landRate": 750.0,
+        "mobileRate": 750.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@KGZ",
+        "nationalUniqueId": "KGZ",
+        "landRate": 1113.0,
+        "mobileRate": 1113.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@KHM",
+        "nationalUniqueId": "KHM",
+        "landRate": 276.0,
+        "mobileRate": 259.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@KOR",
+        "nationalUniqueId": "KOR",
+        "landRate": 53.0,
+        "mobileRate": 80.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@KWT",
+        "nationalUniqueId": "KWT",
+        "landRate": 65.0,
+        "mobileRate": 103.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@LAO",
+        "nationalUniqueId": "LAO",
+        "landRate": 298.0,
+        "mobileRate": 298.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@LBN",
+        "nationalUniqueId": "LBN",
+        "landRate": 414.0,
+        "mobileRate": 634.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@LBR",
+        "nationalUniqueId": "LBR",
+        "landRate": 2199.0,
+        "mobileRate": 2221.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@LBY",
+        "nationalUniqueId": "LBY",
+        "landRate": 884.0,
+        "mobileRate": 884.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@LIE",
+        "nationalUniqueId": "LIE",
+        "landRate": 453.0,
+        "mobileRate": 2945.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@LKA",
+        "nationalUniqueId": "LKA",
+        "landRate": 634.0,
+        "mobileRate": 578.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@LSO",
+        "nationalUniqueId": "LSO",
+        "landRate": 522.0,
+        "mobileRate": 612.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@LTU",
+        "nationalUniqueId": "LTU",
+        "landRate": 660.0,
+        "mobileRate": 1475.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@LUX",
+        "nationalUniqueId": "LUX",
+        "landRate": 116.0,
+        "mobileRate": 116.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@LVA",
+        "nationalUniqueId": "LVA",
+        "landRate": 634.0,
+        "mobileRate": 931.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@MAC",
+        "nationalUniqueId": "MAC",
+        "landRate": 388.0,
+        "mobileRate": 423.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@MAR",
+        "nationalUniqueId": "MAR",
+        "landRate": 1475.0,
+        "mobileRate": 1475.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@MCO",
+        "nationalUniqueId": "MCO",
+        "landRate": 319.0,
+        "mobileRate": 1475.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@MDA",
+        "nationalUniqueId": "MDA",
+        "landRate": 2380.0,
+        "mobileRate": 2380.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@MDV",
+        "nationalUniqueId": "MDV",
+        "landRate": 3036.0,
+        "mobileRate": 3057.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@MEX",
+        "nationalUniqueId": "MEX",
+        "landRate": 91.0,
+        "mobileRate": 91.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@MMR",
+        "nationalUniqueId": "MMR",
+        "landRate": 1044.0,
+        "mobileRate": 660.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@MNE",
+        "nationalUniqueId": "MNE",
+        "landRate": 1350.0,
+        "mobileRate": 1350.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@MNG",
+        "nationalUniqueId": "MNG",
+        "landRate": 116.0,
+        "mobileRate": 116.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@MNP",
+        "nationalUniqueId": "MNP",
+        "landRate": 129.0,
+        "mobileRate": 129.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@MSR",
+        "nationalUniqueId": "MSR",
+        "landRate": 1587.0,
+        "mobileRate": 1587.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@MYS",
+        "nationalUniqueId": "MYS",
+        "landRate": 129.0,
+        "mobileRate": 129.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@NER",
+        "nationalUniqueId": "NER",
+        "landRate": 1143.0,
+        "mobileRate": 1190.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@NGA",
+        "nationalUniqueId": "NGA",
+        "landRate": 341.0,
+        "mobileRate": 341.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@NIC",
+        "nationalUniqueId": "NIC",
+        "landRate": 1337.0,
+        "mobileRate": 1337.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@NIU",
+        "nationalUniqueId": "NIU",
+        "landRate": 2264.0,
+        "mobileRate": 2264.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@NLD",
+        "nationalUniqueId": "NLD",
+        "landRate": 241.0,
+        "mobileRate": 241.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@NOR",
+        "nationalUniqueId": "NOR",
+        "landRate": 319.0,
+        "mobileRate": 319.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@NPL",
+        "nationalUniqueId": "NPL",
+        "landRate": 453.0,
+        "mobileRate": 681.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@NRU",
+        "nationalUniqueId": "NRU",
+        "landRate": 2264.0,
+        "mobileRate": 2264.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@NZL",
+        "nationalUniqueId": "NZL",
+        "landRate": 220.0,
+        "mobileRate": 220.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@OMN",
+        "nationalUniqueId": "OMN",
+        "landRate": 931.0,
+        "mobileRate": 931.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@PAK",
+        "nationalUniqueId": "PAK",
+        "landRate": 172.0,
+        "mobileRate": 172.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@PAN",
+        "nationalUniqueId": "PAN",
+        "landRate": 207.0,
+        "mobileRate": 1246.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@PHL",
+        "nationalUniqueId": "PHL",
+        "landRate": 474.0,
+        "mobileRate": 522.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@PNG",
+        "nationalUniqueId": "PNG",
+        "landRate": 1928.0,
+        "mobileRate": 1928.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@POL",
+        "nationalUniqueId": "POL",
+        "landRate": 207.0,
+        "mobileRate": 1246.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@PRIA",
+        "nationalUniqueId": "PRIA",
+        "landRate": 47.0,
+        "mobileRate": 47.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@PRIB",
+        "nationalUniqueId": "PRIB",
+        "landRate": 47.0,
+        "mobileRate": 47.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@PRT",
+        "nationalUniqueId": "PRT",
+        "landRate": 103.0,
+        "mobileRate": 1928.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@PRY",
+        "nationalUniqueId": "PRY",
+        "landRate": 1928.0,
+        "mobileRate": 1928.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@PSE",
+        "nationalUniqueId": "PSE",
+        "landRate": 660.0,
+        "mobileRate": 793.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@QAT",
+        "nationalUniqueId": "QAT",
+        "landRate": 837.0,
+        "mobileRate": 837.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ROU",
+        "nationalUniqueId": "ROU",
+        "landRate": 47.0,
+        "mobileRate": 99.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@RUS",
+        "nationalUniqueId": "RUS",
+        "landRate": 1337.0,
+        "mobileRate": 1337.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@SAU",
+        "nationalUniqueId": "SAU",
+        "landRate": 677.0,
+        "mobileRate": 431.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@SDN",
+        "nationalUniqueId": "SDN",
+        "landRate": 2221.0,
+        "mobileRate": 2221.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@SEN",
+        "nationalUniqueId": "SEN",
+        "landRate": 1785.0,
+        "mobileRate": 1785.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@SGP",
+        "nationalUniqueId": "SGP",
+        "landRate": 91.0,
+        "mobileRate": 91.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@SLE",
+        "nationalUniqueId": "SLE",
+        "landRate": 2199.0,
+        "mobileRate": 2199.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@SLV",
+        "nationalUniqueId": "SLV",
+        "landRate": 781.0,
+        "mobileRate": 785.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@SOM",
+        "nationalUniqueId": "SOM",
+        "landRate": 3432.0,
+        "mobileRate": 3432.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@SRB",
+        "nationalUniqueId": "SRB",
+        "landRate": 677.0,
+        "mobileRate": 677.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@SVK",
+        "nationalUniqueId": "SVK",
+        "landRate": 21561.0,
+        "mobileRate": 21561.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@SVN",
+        "nationalUniqueId": "SVN",
+        "landRate": 375.0,
+        "mobileRate": 375.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@SWE",
+        "nationalUniqueId": "SWE",
+        "landRate": 375.0,
+        "mobileRate": 375.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@SWZ",
+        "nationalUniqueId": "SWZ",
+        "landRate": 116.0,
+        "mobileRate": 116.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@SYC",
+        "nationalUniqueId": "SYC",
+        "landRate": 4053.0,
+        "mobileRate": 4053.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@SYR",
+        "nationalUniqueId": "SYR",
+        "landRate": 660.0,
+        "mobileRate": 660.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@TCA",
+        "nationalUniqueId": "TCA",
+        "landRate": 561.0,
+        "mobileRate": 561.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@TCD",
+        "nationalUniqueId": "TCD",
+        "landRate": 3105.0,
+        "mobileRate": 3105.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@TGO",
+        "nationalUniqueId": "TGO",
+        "landRate": 897.0,
+        "mobileRate": 1350.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@THA",
+        "nationalUniqueId": "THA",
+        "landRate": 138.0,
+        "mobileRate": 138.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@TJK",
+        "nationalUniqueId": "TJK",
+        "landRate": 660.0,
+        "mobileRate": 660.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@TKM",
+        "nationalUniqueId": "TKM",
+        "landRate": 444.0,
+        "mobileRate": 444.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@TTO",
+        "nationalUniqueId": "TTO",
+        "landRate": 901.0,
+        "mobileRate": 901.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@TUN",
+        "nationalUniqueId": "TUN",
+        "landRate": 3963.0,
+        "mobileRate": 3963.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@TUR",
+        "nationalUniqueId": "TUR",
+        "landRate": 151.0,
+        "mobileRate": 1902.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@TWN",
+        "nationalUniqueId": "TWN",
+        "landRate": 60.0,
+        "mobileRate": 388.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@TZA",
+        "nationalUniqueId": "TZA",
+        "landRate": 1113.0,
+        "mobileRate": 1100.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@UGA",
+        "nationalUniqueId": "UGA",
+        "landRate": 1587.0,
+        "mobileRate": 1587.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@UKR",
+        "nationalUniqueId": "UKR",
+        "landRate": 772.0,
+        "mobileRate": 1113.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@URY",
+        "nationalUniqueId": "URY",
+        "landRate": 750.0,
+        "mobileRate": 750.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@USA",
+        "nationalUniqueId": "USA",
+        "landRate": 47.0,
+        "mobileRate": 47.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@USAA",
+        "nationalUniqueId": "USAA",
+        "landRate": 129.0,
+        "mobileRate": 129.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@USAH",
+        "nationalUniqueId": "USAH",
+        "landRate": 47.0,
+        "mobileRate": 47.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@UZB",
+        "nationalUniqueId": "UZB",
+        "landRate": 379.0,
+        "mobileRate": 379.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@VEN",
+        "nationalUniqueId": "VEN",
+        "landRate": 246.0,
+        "mobileRate": 1928.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@VGB",
+        "nationalUniqueId": "VGB",
+        "landRate": 923.0,
+        "mobileRate": 923.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@VIR",
+        "nationalUniqueId": "VIR",
+        "landRate": 73.0,
+        "mobileRate": 73.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@VNM",
+        "nationalUniqueId": "VNM",
+        "landRate": 224.0,
+        "mobileRate": 224.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@VUT",
+        "nationalUniqueId": "VUT",
+        "landRate": 3558.0,
+        "mobileRate": 3558.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@WSM",
+        "nationalUniqueId": "WSM",
+        "landRate": 2717.0,
+        "mobileRate": 3204.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@YEM",
+        "nationalUniqueId": "YEM",
+        "landRate": 634.0,
+        "mobileRate": 634.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ZAF",
+        "nationalUniqueId": "ZAF",
+        "landRate": 444.0,
+        "mobileRate": 194.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ZMB",
+        "nationalUniqueId": "ZMB",
+        "landRate": 2216.0,
+        "mobileRate": 2216.0,
+        "currency": "KRW",
+        "release": 1
+      },
+      {
+        "rateId": "ACT0009@CMT0001@ZWE",
+        "nationalUniqueId": "ZWE",
+        "landRate": 2255.0,
+        "mobileRate": 2255.0,
+        "currency": "KRW",
+        "release": 1
+      }
+    ],
+    "maxRelease": 1,
+    "totalCount": 188
+  }
+}

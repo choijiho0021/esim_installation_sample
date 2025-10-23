@@ -1,0 +1,24 @@
+[
+  {
+    "seqnum": 863,
+    "imgurl": "https://wmstgbb001.blob.core.windows.net/wm-images/esim.web/main/mainBan/mainBan_Benefit.png",
+    "title": "지예은 교체",
+    "redirectURL": "https://dosirakesim.com/Event/DosirakMall",
+    "redirectURLMobile": "https://dosirakesim.com/Event/DosirakMall",
+    "description_txt": "",
+    "viewType": 0,
+    "startingdate": "2025-04-01",
+    "finishingdate": "2027-04-08"
+  },
+  {
+    "seqnum": 862,
+    "imgurl": "https://wmstgbb001.blob.core.windows.net/wm-images/esim.web/main/mainBan/mainBan_Call.png",
+    "title": "앱통화",
+    "redirectURL": "https://dosirakesim.com/event/dosiraktalk",
+    "redirectURLMobile": "https://dosirakesim.com/event/dosiraktalk",
+    "description_txt": "",
+    "viewType": 0,
+    "startingdate": "2025-04-01",
+    "finishingdate": "2027-04-01"
+  }
+]

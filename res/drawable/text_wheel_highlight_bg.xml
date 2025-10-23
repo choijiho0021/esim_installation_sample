@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/c011" />
+    <corners android:radius="@dimen/wheel_picker_highlight_radius" />
+</shape>

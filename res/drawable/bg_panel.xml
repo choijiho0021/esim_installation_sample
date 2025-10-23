@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <padding android:top="0.5dip" />
+            <corners android:topLeftRadius="20.0dip" android:topRightRadius="20.0dip" />
+            <solid android:color="#00cccccc" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:top="0.5dip" />
+            <corners android:topLeftRadius="20.0dip" />
+            <solid android:color="#06cccccc" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:top="0.5dip" />
+            <corners android:topLeftRadius="20.0dip" android:topRightRadius="20.0dip" />
+            <solid android:color="#09cccccc" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:top="0.5dip" />
+            <corners android:topLeftRadius="20.0dip" android:topRightRadius="20.0dip" />
+            <solid android:color="#0bcccccc" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:top="0.5dip" />
+            <corners android:topLeftRadius="20.0dip" android:topRightRadius="20.0dip" />
+            <solid android:color="#0dcccccc" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:top="0.5dip" />
+            <corners android:topLeftRadius="20.0dip" android:topRightRadius="20.0dip" />
+            <solid android:color="#10cccccc" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:top="0.5dip" />
+            <corners android:topLeftRadius="20.0dip" android:topRightRadius="20.0dip" />
+            <solid android:color="#12cccccc" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:top="0.5dip" />
+            <solid android:color="#15cccccc" />
+            <corners android:topLeftRadius="20.0dip" android:topRightRadius="20.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:top="0.5dip" />
+            <solid android:color="#17cccccc" />
+            <corners android:topLeftRadius="20.0dip" android:topRightRadius="20.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding android:top="0.5dip" />
+            <solid android:color="#1acccccc" />
+            <corners android:topLeftRadius="20.0dip" android:topRightRadius="20.0dip" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="@color/c009" />
+            <corners android:topLeftRadius="20.0dip" android:topRightRadius="20.0dip" />
+        </shape>
+    </item>
+</layer-list>
